@@ -17,7 +17,7 @@ class frontController extends freestyle\controller{
 }
 ```
 
-.htaccess
+/.htaccess
 ```
 RewriteEngine On
 RewriteBase / 
