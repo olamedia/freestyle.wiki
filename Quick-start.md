@@ -1,5 +1,3 @@
-# Quick start
-
 /bootstrap.php
 ```php
 require __DIR__.'/freestyle/autoloader.php'; // TODO
