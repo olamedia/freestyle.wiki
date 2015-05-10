@@ -1,4 +1,4 @@
-/bootstrap.php
+`/bootstrap.php`
 ```php
 require __DIR__.'/freestyle/autoloader.php'; // TODO
 require __DIR__.'/controllers/frontController.php';
@@ -6,7 +6,7 @@ require __DIR__.'/controllers/frontController.php';
 frontController::run('/');
 ```
 
-/controllers/frontController.php
+`/controllers/frontController.php`
 ```php
 <?php
 
@@ -17,7 +17,7 @@ class frontController extends freestyle\controller{
 }
 ```
 
-/.htaccess
+`/.htaccess`
 ```
 RewriteEngine On
 RewriteBase / 
