@@ -1,6 +1,6 @@
 **`/bootstrap.php`**
 ```php
-require __DIR__.'/freestyle/autoloader.php'; // TODO
+require __DIR__.'/freestyle/src/autoload.php';
 require __DIR__.'/controllers/frontController.php';
 
 frontController::run('/');
