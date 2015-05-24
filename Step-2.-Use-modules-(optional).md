@@ -13,7 +13,8 @@ freestyle\modulesLoader::create(__DIR__.'/modulesV2');
 // Tag to separate overloading (framework itself tagged as 'freestyle')
 freestyle\modulesLoader::create(__DIR__.'/blogModules', 'blog');
 freestyle\modulesLoader::create(__DIR__.'/forumModules', 'forum');
-freestyle\modulesLoader::create(__DIR__.'/forumModulesV2', 'forum'); // overloads only "forum" modules
+// Overload only "forum" modules
+freestyle\modulesLoader::create(__DIR__.'/forumModulesV2', 'forum');
 ```
 
 **Example `module.php`**
