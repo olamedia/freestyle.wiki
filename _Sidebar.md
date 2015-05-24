@@ -1,2 +1,2 @@
-The wiki and the framework itself are in progress state.
-Do not recommended to use it in production atm.
+The wiki and the framework itself are not complete.
+Do not recommended to use in production.
