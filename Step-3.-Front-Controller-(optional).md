@@ -4,6 +4,9 @@ Front controller is one which recieves all the requests.
 
 **Example `bootstrap.php`**
 ```php
+<?php
+require __DIR__.'/freestyle/src/autoload.php';
+freestyle\modulesLoader::create(__DIR__.'/modules');
 frontController::run('/');
 ```
 
