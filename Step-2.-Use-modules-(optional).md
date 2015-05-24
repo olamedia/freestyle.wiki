@@ -7,14 +7,6 @@ You can look at the framework sources for `module.php` examples.
 ```php
 <?php
 freestyle\modulesLoader::create(__DIR__.'/modules');
-// **Advanced usage:**
-// Overload some modules
-freestyle\modulesLoader::create(__DIR__.'/modulesV2');
-// Tag to separate overloading (framework itself tagged as 'freestyle')
-freestyle\modulesLoader::create(__DIR__.'/blogModules', 'blog');
-freestyle\modulesLoader::create(__DIR__.'/forumModules', 'forum');
-// Overload only "forum" modules
-freestyle\modulesLoader::create(__DIR__.'/forumModulesV2', 'forum');
 ```
 
 **Example `module.php`**
@@ -38,4 +30,16 @@ $autoload = [
 /modules/mymodule2
 /modules/mymodule2/myclass3.php
 /modules/mymodule2/module.php
+```
+
+**Advanced usage:**
+```php
+<?php
+// Overload some modules
+freestyle\modulesLoader::create(__DIR__.'/modulesV2');
+// Tag to separate overloading (framework itself tagged as 'freestyle')
+freestyle\modulesLoader::create(__DIR__.'/blogModules', 'blog');
+freestyle\modulesLoader::create(__DIR__.'/forumModules', 'forum');
+// Overload only "forum" modules
+freestyle\modulesLoader::create(__DIR__.'/forumModulesV2', 'forum');
 ```
