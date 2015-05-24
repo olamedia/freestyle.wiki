@@ -1,3 +1,16 @@
+This framework uses single script as the entry point.
+To rewrite requests you wish to, refer to the your webserver (apache, nginx etc) reference.
+
+**Apache example:**
+`.htaccess`
+```
+RewriteEngine On
+RewriteBase / 
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule .* bootstrap.php [L,QSA]
+```
+
 **`/bootstrap.php`**
 ```php
 require __DIR__.'/freestyle/src/autoload.php';
@@ -17,11 +30,3 @@ class frontController extends freestyle\controller{
 }
 ```
 
-**`/.htaccess`**
-```
-RewriteEngine On
-RewriteBase / 
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule .* bootstrap.php [L,QSA]
-```
