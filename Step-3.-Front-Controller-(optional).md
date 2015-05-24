@@ -22,6 +22,7 @@ class frontController extends freestyle\controller{
 ```
 
 Usually, front controllers just redirects request to another controllers instead of processing it.
+
 **Example `frontController.php`**
 ```php
 <?php
