@@ -1,4 +1,4 @@
-The purpose of using modules is to separate logic of the application into small, partially reusable pieces.
+The purpose of using modules is to separate logic of the large application into small, partially reusable pieces.
 
 Modules basically are named folders, which contains a `module.php` bootstrapping script.
 You can look at the framework sources for `module.php` examples.
