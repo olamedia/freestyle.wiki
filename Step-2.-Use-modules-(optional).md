@@ -26,7 +26,7 @@ $autoload = [
 /modules
 /modules/mymodule1
 /modules/mymodule1/myclass.php
-/modules/mymodule1/myclass2.php
+/modules/mymodule1/myfolder/myclass2.php
 /modules/mymodule1/module.php
 /modules/mymodule2
 /modules/mymodule2/myclass3.php
