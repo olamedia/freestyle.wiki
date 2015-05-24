@@ -1,5 +1,5 @@
 # URL Path
-Front controller receives `base path` from calling ::run('/app/') method with the first argument.
+Front controller receives `base path` from calling `::run('/app/')` method with the first argument.
 Each controller strips `base path` from the beginning of `request path`. Resulting `relative path` gets splitted by slashes `/`. The first segment is used as `action`.
 
 # Basic Methods
