@@ -3,9 +3,10 @@ The purpose of using modules is to separate logic of the application into small,
 Modules basically are named folders, which contains a `module.php` bootstrapping script.
 You can look at the framework sources for `module.php` examples.
 
-**Include your `__DIR__.'/modules'` folder**
+**Include your `__DIR__.'/modules'` folder (`bootstrap.php` example)**
 ```php
 <?php
+require __DIR__.'/freestyle/src/autoload.php';
 freestyle\modulesLoader::create(__DIR__.'/modules');
 ```
 
