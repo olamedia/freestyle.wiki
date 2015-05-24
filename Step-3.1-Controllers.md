@@ -4,11 +4,17 @@ Each controller strips `base path` from the beginning of `request path`. Resulti
 
 # Basic Methods
 If there was no segments (base=request), the following methods will be used, if found:
+
 `public function init(){}`
+
 `public function show(){}`
+
 Else, the `action` is added to the right, with capitalized first letter:
+
 `public function initSomeAction(){}`
+
 `public function showSomeAction(){}`
+
 ```php
 <?php
 
