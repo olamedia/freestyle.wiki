@@ -1,4 +1,4 @@
-This framework uses single script as the entry point.
+This framework uses single script (`bootstrap.php` further on) as the entry point.
 To rewrite requests you wish to, refer to the your webserver (apache, nginx etc) reference.
 
 **Apache example:**
