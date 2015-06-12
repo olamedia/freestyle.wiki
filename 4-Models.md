@@ -35,5 +35,24 @@ freestyle\link::getInstance('mydb')
     ])
     ;
 ```
-
-
+# Working with
+```php
+<?php
+$m = new myModel();
+$m['text'] = 'test';
+$m->save(); // simple
+```
+# Select from database
+## Using fields
+```php
+<?php
+$models = myModel::all();
+$total = count($models);
+foreach ($models as $model){
+    // Iterate through all rows
+}
+$emptyTextCount = count($models->select($models['text']->is('')));
+foreach ($models->select($models['text']->is('')) as $model){
+    // Iterate through rows with "text" = ''
+}
+```
